@@ -4,7 +4,9 @@ I'm **Gianluca**, a molecular ecology researcher specializing in **environmental
 
 🔬 Currently working on eDNA-based biodiversity monitoring  
 🎓 Looking for a PhD position in evolutionary biology/molecular ecology  
-📫 Reach me on [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--8724--6940-green?logo=orcid)](https://orcid.org/0009-0000-8724-6940)<!--
+📫 Reach me on [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--8724--6940-green?logo=orcid)](https://orcid.org/0009-0000-8724-6940)
+
+<!--
 
 **Gianlucauy/Gianlucauy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
