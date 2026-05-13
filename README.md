@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--8724--6940-green?logo=orcid)](https://orcid.org/0009-0000-8724-6940)
 <!--
 **Gianlucauy/Gianlucauy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
