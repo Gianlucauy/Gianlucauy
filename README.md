@@ -1,9 +1,6 @@
 ## 🌱 Early-stage researcher | molecular ecology & eDNA
 
-I'm **Gianluca**, a molecular ecology researcher specializing in **environmental DNA (eDNA)** and species-specific primer design.
-
 🔬 Currently working on eDNA-based biodiversity monitoring  
-🎓 Looking for a PhD position in evolutionary biology/molecular ecology  
 📫 Reach me on [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--8724--6940-green?logo=orcid)](https://orcid.org/0009-0000-8724-6940)
 
 <!--
